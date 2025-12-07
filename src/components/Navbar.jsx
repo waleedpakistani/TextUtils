@@ -1,5 +1,7 @@
 import React from "react";
 
+// Start React
+
 export default function Navbar(props) {
   return (
     <div>
