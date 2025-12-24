@@ -1,5 +1,14 @@
+body {
+  background-color: #f5f0ff;
+}
 .App {
   text-align: center;
+}
+
+h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 72px;
+  color: #0ccac4;
 }
 
 .App-logo {
